@@ -4,17 +4,11 @@ Prereqs:
 
 
 ![image](https://github.com/user-attachments/assets/402211eb-d62a-4eb4-897d-1a72160cf6ec)
-
-
 ![image](https://github.com/user-attachments/assets/9033a06f-3d9a-4dce-bd48-83347c221cf8)
-/br
-I couldn't change my network to be discoverable.
+A problem that I ran into is that it won't let me change my network to be discoverable. 
 
-DSRM: Directory Services Restore Mode
 
 ![image](https://github.com/user-attachments/assets/cc0a91cd-af78-4669-8fcb-ef65d6336abf)
-
-Please note this difference: Domain Admins have power over everything within an AD domain, whereas Local Admins have power over everything within a singular installed OS and not within AD. 
 
 ![image](https://github.com/user-attachments/assets/f4b5f1c2-eccb-4a5a-bb20-bc9f8a33d2f8)
 
@@ -36,4 +30,7 @@ When your host is added, the capability to resolve a host by its hostname is ena
 
 hell yeah
 
-
+# Terms to remember
+* DSRM: Directory Services Restore Mode
+* Domain Admins have power over an Active Directory domain
+* Local Admins have power over an installed OS and not in the AD. 
