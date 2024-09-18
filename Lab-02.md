@@ -17,10 +17,10 @@ I saved both of these screenshots for future reference in case I did something w
 ![image](https://github.com/user-attachments/assets/65c10b53-44a3-4ee3-b819-96ffac7b205a)
 To view the DNS Settings you go to Server manager, DNS in the sidebar, right click your DNS server, click DNS Manager, and then you can view and edit that server's properties.
 
-
+# IPv4 Properties
 ![image](https://github.com/user-attachments/assets/04a1f5d4-5dca-40aa-9a8a-acf957033e48)
+One of the ways to view or edit the ipv4 properties you go to control panel, network and 
 
-Find and invoke DNS Manager from the Server Manager/DNS/AD01 context menu
 
 When your host is added, the capability to resolve a host by its hostname is enabled.  The reverse is not true.  We cannot get a hostname by IP address until we create a reverse lookup zone.
 
