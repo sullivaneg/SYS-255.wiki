@@ -11,6 +11,7 @@ A problem that I ran into is that it won't let me change my network to be discov
 ![image](https://github.com/user-attachments/assets/cc0a91cd-af78-4669-8fcb-ef65d6336abf)
 
 ![image](https://github.com/user-attachments/assets/f4b5f1c2-eccb-4a5a-bb20-bc9f8a33d2f8)
+I saved both of these screenshots for future reference in case I did somethign wrong with configuration. 
 
 ![image](https://github.com/user-attachments/assets/65c10b53-44a3-4ee3-b819-96ffac7b205a)
 
