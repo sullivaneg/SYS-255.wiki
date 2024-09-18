@@ -13,10 +13,10 @@ To view the DNS Settings you go to Server manager, DNS in the sidebar, right cli
 ![image](https://github.com/user-attachments/assets/04a1f5d4-5dca-40aa-9a8a-acf957033e48)
 One of the ways to view or edit the ipv4 properties you go to control panel, network and sharing center, network connections, right click ethernet0, in the ethernet properties popup window navigate to ipv4 and double click to get to ipv4 properties. 
 
-
-When your host is added, the capability to resolve a host by its hostname is enabled.  The reverse is not true.  We cannot get a hostname by IP address until we create a reverse lookup zone.
-
+# Reverse Lookup Zone
 ![image](https://github.com/user-attachments/assets/4460e668-ae6d-4b29-baa9-5bf3ef790a95)
+I learned that when you add a host, you automatically can resolve a host by its hostname. But you can't automatically do the reverse and resolve a hostname by a host IP, so you create a reverse lookup zone. To create this, you right-click the reverse lookup zones folder under the DNs server you're using. Then you click new zone, input the network ID you want to add, and then add the hostname, FQDN, and Ip address for the host.
+
 
 ![image](https://github.com/user-attachments/assets/51a593ac-fb5f-4b1f-83a4-19e372a437f7)
 
