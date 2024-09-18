@@ -17,9 +17,7 @@ One of the ways to view or edit the ipv4 properties you go to control panel, net
 ![image](https://github.com/user-attachments/assets/4460e668-ae6d-4b29-baa9-5bf3ef790a95)
 I learned that when you add a host, you automatically can resolve a host by its hostname. But you can't automatically do the reverse and resolve a hostname by a host IP, so you create a reverse lookup zone. To create this, you right-click the reverse lookup zones folder under the DNs server you're using. Then you click new zone, input the network ID you want to add, and then add the hostname, FQDN, and Ip address for the host.
 
-
-![image](https://github.com/user-attachments/assets/51a593ac-fb5f-4b1f-83a4-19e372a437f7)
-
+# Checking that everything works
 ![image](https://github.com/user-attachments/assets/6221593a-384b-479d-ae2b-35b61ecf2bce)
 
 ![image](https://github.com/user-attachments/assets/00b90963-b2f1-4c2e-bc39-02d488361ead)
@@ -39,4 +37,5 @@ A problem that I ran into is that it won't let me change my network to be discov
 ![image](https://github.com/user-attachments/assets/cc0a91cd-af78-4669-8fcb-ef65d6336abf)
 ![image](https://github.com/user-attachments/assets/f4b5f1c2-eccb-4a5a-bb20-bc9f8a33d2f8)
 I saved both of these screenshots for future reference in case I did something wrong with configuration.
-
+![image](https://github.com/user-attachments/assets/51a593ac-fb5f-4b1f-83a4-19e372a437f7)
+My log-in
