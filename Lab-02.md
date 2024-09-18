@@ -1,10 +1,10 @@
 Prereqs: 
 ![image](https://github.com/user-attachments/assets/65505bfa-9151-4087-bc1a-c873fda961a6)
 /br One thing I learned that I want to keep in mind for future labs is that unless fw01 was turned on within vSphere I couldn't access google.com. So, the fw-01 vm has to be turned on in order to access the DNS server - for now, I'm not sure if this changes now that after this lab the DNS server is through 10.0.5.5 and not 10.0.5.2. 
-/br
-/br
+
 
 ![image](https://github.com/user-attachments/assets/402211eb-d62a-4eb4-897d-1a72160cf6ec)
+
 
 ![image](https://github.com/user-attachments/assets/9033a06f-3d9a-4dce-bd48-83347c221cf8)
 /br
