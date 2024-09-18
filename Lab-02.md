@@ -1,8 +1,9 @@
-Prereqs: 
+# Overview
+In this lab we set up the active directory Vm. Through that we set up the emma domain and managed that and the DNS server through the server manager. 
+
+# Pre-lab prereqs
 ![image](https://github.com/user-attachments/assets/65505bfa-9151-4087-bc1a-c873fda961a6)
 /br One thing I learned that I want to keep in mind for future labs is that unless fw01 was turned on within vSphere I couldn't access google.com. So, the fw-01 vm has to be turned on in order to access the DNS server - for now, I'm not sure if this changes now that after this lab the DNS server is through 10.0.5.5 and not 10.0.5.2. 
-
- 
 
 # DNS Manager
 ![image](https://github.com/user-attachments/assets/65c10b53-44a3-4ee3-b819-96ffac7b205a)
