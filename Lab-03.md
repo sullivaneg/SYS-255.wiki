@@ -32,11 +32,30 @@ Some of these were review from previously working with Kali in SEC-110 but I wan
 * cmp (check if files are identical)
 * ps (displays your active processes)
 
+***
+# Lab Specifics
+# DNS 
+in the lab I was asked to reference last week's lab, and figure out how to add A and PTR records for dhcp01 to the DNS configuration on ad01. Here were the steps I took to do this.
+> * I signed into my ad02 vm using the emma administrator account
+> * I navigated to my server manager, then local server, then DNS
+> * I right-clicked on AD01-EMMA and clicked DNS manager
+> * I went to ad01-Emma.emma.local/emma.local and right clicked and clicked new host (A or AAAA)
+> * I made the name dhcp01-emma
+> * I typed in ifconfig on dhcp01-emma and double checked my ip address, then I added the ip address 10.0.5.3 to the A record for dhcp01-emma
+> * Since the 5.0.10.0 ip address reverse lookup zone already exists, it added the associated PTR record for the A record to my reverse lookup zone. 
+In the lab it had me check if I could ping my dhcp server from the workstation using just the hostname. I was successful. I was also curious if I could do it in reverse, since that would test if my PTR record existed. So I ran nslookup and the ip of the dhcp server. 
 ![image](https://github.com/user-attachments/assets/7aeae223-d3a2-4317-b653-0b78b4464954)
+# History
+I learned that I the history commands you see under history | head -n 10 depend on which user you are signed in as. It makes sense. I was just confused at first as to why certain commands were missing from the short list that I got for the deliverable so I did sudo -i and ran the history command again and found an entirely different set of 10.
 ![image](https://github.com/user-attachments/assets/518dc2b9-03f0-4b73-9b00-96017f1af701)
 ![image](https://github.com/user-attachments/assets/940fb67c-9cf5-4e18-87cb-8fa35eff016e)
 ![image](https://github.com/user-attachments/assets/c62774cf-7f75-4efa-9f1f-338d35dcfc16)
 
+***
+# Save for later
 # Configuration of the dhcp server
 ![image](https://github.com/user-attachments/assets/97242264-e91c-4532-bdff-1ebd45c17dd6)
 I'm saving this image in case I need to troubleshoot later.
+# ECDSA 
+![image](https://github.com/user-attachments/assets/7aeae223-d3a2-4317-b653-0b78b4464954)
+I'm not sure I'll ever need this but I saved it just in case.
