@@ -47,15 +47,18 @@ In the lab it had me check if I could ping my dhcp server from the workstation u
 ![image](https://github.com/user-attachments/assets/7aeae223-d3a2-4317-b653-0b78b4464954)
 # History
 I learned that I the history commands you see under history | head -n 10 depend on which user you are signed in as. It makes sense. I was just confused at first as to why certain commands were missing from the short list that I got for the deliverable so I did sudo -i and ran the history command again and found an entirely different set of 10.
-![image](https://github.com/user-attachments/assets/518dc2b9-03f0-4b73-9b00-96017f1af701)
 ![image](https://github.com/user-attachments/assets/940fb67c-9cf5-4e18-87cb-8fa35eff016e)
 ![image](https://github.com/user-attachments/assets/c62774cf-7f75-4efa-9f1f-338d35dcfc16)
 
+***
+# Reflection
+I didn't have as much trouble with this lab as I thought I would. I find that slowly but surely I'm learning how to do things. I just fear that my success comes from being given the step and then being able to remember how to do that specific step. I worry that when we have no steps I won't be sure where to start.
 ***
 # Save for later
 # Configuration of the dhcp server
 ![image](https://github.com/user-attachments/assets/97242264-e91c-4532-bdff-1ebd45c17dd6)
 I'm saving this image in case I need to troubleshoot later.
 # ECDSA 
-![image](https://github.com/user-attachments/assets/7aeae223-d3a2-4317-b653-0b78b4464954)
+![image](https://github.com/user-attachments/assets/518dc2b9-03f0-4b73-9b00-96017f1af701)
 I'm not sure I'll ever need this but I saved it just in case.
+
