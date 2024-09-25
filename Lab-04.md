@@ -37,6 +37,7 @@ Since we're running Rocky instead of CentOS some of the commands are different. 
 * Cat /var/log/dhcpd.log | grep “wks01-Emma”
 ## Deliverable 5
 ### Something I tried
+![image](https://github.com/user-attachments/assets/f815da2e-116b-408d-9ab7-aac6f95c8d99)
 * Open server manager, click manage, add roles and features, add DHCP server to roles, install
 * DHCP should be in tools now, click on that
 * Go to ad01-emma.emma/IPv4
@@ -55,9 +56,3 @@ Since we're running Rocky instead of CentOS some of the commands are different. 
 > * max-lease-time 7200;
 
 ***
-
-
-
-
-
-![image](https://github.com/user-attachments/assets/f815da2e-116b-408d-9ab7-aac6f95c8d99)
