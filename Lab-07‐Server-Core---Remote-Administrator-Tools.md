@@ -28,6 +28,7 @@ Source I used:
 * Go to common tab and turn on Run in logged on users’s security context and Item-level Targeting
 > * Go to the targeting tab:
 > > * New Item, Security Group: Group: Sales-Users
+![image](https://github.com/user-attachments/assets/53b92608-bb83-457a-9e7b-214a5c81ce1f)
 * Back in the group policy management right click users and link my GPO. 
 * I also added the Sales-Users group to the security GPO settings, not sure if I had to do this but we did that for the last lab. 
 * My computer finally let me rename my group policy lol. It’s named Sales-Sharing
@@ -36,5 +37,3 @@ Source I used:
 * I didn’t have access for some reason, I added myself to the Sales-Group for a second. I didn't have to do this I realized later, my trouble was with TYPOS!
 * I made a mistake when I first set up the Drive Map and I did FS01\Sales instead of FS01-Emma\Sales and I also forgot to do two back slashes at the beginning
 
-
-![image](https://github.com/user-attachments/assets/53b92608-bb83-457a-9e7b-214a5c81ce1f)
