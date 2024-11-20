@@ -24,7 +24,6 @@ In this lab we configured a Windows Server that we previously configured as a Fi
 * Powershell on AD:
 > * Open as administrator
 > * Add-WindowsFeature RSAT-DHCP
-![image](https://github.com/user-attachments/assets/e737b3b6-43cd-4b67-8e20-2fcd9d9f1586)
 > * Import-Module DHCPSERVER
 > * Add-DhcpServerv4Scope -ComputerName "FS01-Emma" -Name "Main Network" -StartRange 10.0.5.150 -EndRange 10.0.5.200 -SubnetMask 255.255.255.0
 > * Set-DhcpServerv4OptionValue -ComputerName "FS01-Emma" -ScopeId 10.0.5.0 -Router 10.0.5.2
