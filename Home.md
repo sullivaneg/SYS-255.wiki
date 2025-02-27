@@ -1,3 +1,4 @@
-# Important Links
-* [Viewportal](https://viewportal.champlain.edu)
-* [Center]( https://vcenter02.cyber.local)
+Welcome to my SYS255 Tech Journal.
+# System Administration I
+# Labs
+# Main Topics
